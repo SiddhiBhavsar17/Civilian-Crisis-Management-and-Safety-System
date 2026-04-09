@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crisis Dashboard</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js"></script>
+</head>
+<body>
+    <h1 class="title">CRISIS MANAGEMENT DASHBOARD</h1>
+
+<div class="main">
+    <!-- ADMIN PANEL -->
+    <div class="panel card" onclick="openAdmin()">
+        <h2>Admin Panel</h2>
+    </div>
+
+    <!-- USER PANEL -->
+    <div class="panel card" onclick="openUser()">
+        <h2>User Panel</h2>
+    </div>
+</div>
+
+<!-- ADMIN ACTIONS -->
+<div id="adminSection" class="hidden center">
+    <button onclick="showForm('event')">Add Event</button>
+    <button onclick="showForm('resource')">Add Resource</button>
+</div>
+
+<!-- FORMS -->
+<div id="formSection" class="hidden center"></div>
+
+<!-- USER VIEW -->
+<div id="userSection" class="hidden">
+
+    <h2 class="section-title">Live Events</h2>
+    <div id="eventsList" class="grid"></div>
+
+    <h2 class="section-title">Emergency Contacts</h2>
+    <table class="table">
+        <tr><th>Service</th><th>Number</th></tr>
+        <tr><td>Police</td><td>100</td></tr>
+        <tr><td>Ambulance</td><td>102</td></tr>
+        <tr><td>Fire Brigade</td><td>101</td></tr>
+        <tr><td>Disaster Management</td><td>108</td></tr>
+    </table>
+
+    <h2 class="section-title">Resources</h2>
+    <table class="table" id="resourceTable"></table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

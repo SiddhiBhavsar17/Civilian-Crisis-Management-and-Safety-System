@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* CENTER TITLE */
+.title {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* MAIN PANELS */
+.main {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+/* CARD STYLE */
+.card {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    cursor: pointer;
+
+    box-shadow: 0 0 25px rgba(255,120,0,0.4);
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* CENTER AREA */
+.center {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* BUTTONS */
+button {
+    margin: 10px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: orange;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* GRID FOR EVENTS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* EVENT CARD */
+.event-card {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+
+    box-shadow: 0 0 20px rgba(255,100,0,0.5);
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* TABLE */
+.table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.table th {
+    background: #222;
+}
+
+/* HIDE */
+.hidden {
+    display: none;
+}
+
+/* 🔥 FIRE PARTICLES */
+body::after {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 50% 100%, rgba(255,120,0,0.2), transparent);
+    animation: fire 3s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes fire {
+    0% { opacity: 0.3; }
+    100% { opacity: 0.6; }
+}
